@@ -1,0 +1,456 @@
+{
+  "users": [
+    {
+      "id": "usr-donor-1",
+      "name": "Elena Vance",
+      "email": "donor@greenleaf.org",
+      "password": "password123",
+      "role": "donor",
+      "organizationName": "GreenLeaf Bistro & Catering",
+      "organizationType": "Restaurant",
+      "phone": "+1 (415) 555-0142",
+      "address": "420 Market Street, Suite B",
+      "city": "San Francisco",
+      "status": "Verified",
+      "createdAt": "2026-11-02T12:39:25.875Z"
+    },
+    {
+      "id": "usr-donor-2",
+      "name": "Marcus Chen",
+      "email": "kitchen@oakridgehostel.org",
+      "password": "password123",
+      "role": "donor",
+      "organizationName": "Oakridge Student Hostel",
+      "organizationType": "Hostel",
+      "phone": "+1 (415) 555-0189",
+      "address": "880 Valencia Street",
+      "city": "San Francisco",
+      "status": "Verified",
+      "createdAt": "2026-11-10T00:39:25.875Z"
+    },
+    {
+      "id": "usr-donor-3",
+      "name": "Claire Moreau",
+      "email": "bakery@hearthstone.org",
+      "password": "password123",
+      "role": "donor",
+      "organizationName": "Hearthstone Artisan Bakery",
+      "organizationType": "Bakery",
+      "phone": "+1 (415) 555-0166",
+      "address": "1524 Haight Street",
+      "city": "San Francisco",
+      "status": "Verified",
+      "createdAt": "2026-11-19T04:39:25.875Z"
+    },
+    {
+      "id": "usr-ngo-1",
+      "name": "David Okafor",
+      "email": "ngo@hopekitchen.org",
+      "password": "password123",
+      "role": "ngo",
+      "organizationName": "HopeKitchen Community Relief",
+      "registrationId": "NGO-94102-CA",
+      "phone": "+1 (415) 555-0194",
+      "address": "1155 Howard Street",
+      "city": "San Francisco",
+      "status": "Verified",
+      "createdAt": "2026-10-26T00:39:25.875Z"
+    },
+    {
+      "id": "usr-ngo-2",
+      "name": "Priya Nair",
+      "email": "intake@harborshelter.org",
+      "password": "password123",
+      "role": "ngo",
+      "organizationName": "Harbor Family Shelter Network",
+      "registrationId": "NGO-88241-CA",
+      "phone": "+1 (415) 555-0128",
+      "address": "309 Mission Bay Blvd",
+      "city": "San Francisco",
+      "status": "Verified",
+      "createdAt": "2026-11-06T16:39:25.875Z"
+    },
+    {
+      "id": "usr-ngo-3",
+      "name": "Samuel Rivera",
+      "email": "ops@eastbaypantry.org",
+      "password": "password123",
+      "role": "ngo",
+      "organizationName": "East Bay Youth Pantry",
+      "registrationId": "NGO-77410-CA",
+      "phone": "+1 (510) 555-0177",
+      "address": "612 Telegraph Ave",
+      "city": "Oakland",
+      "status": "Pending",
+      "createdAt": "2026-12-01T18:39:25.875Z"
+    },
+    {
+      "id": "usr-admin-1",
+      "name": "Sophia Patel",
+      "email": "admin@foodshare.org",
+      "password": "password123",
+      "role": "admin",
+      "organizationName": "FoodShare Operations Hub",
+      "phone": "+1 (415) 555-0100",
+      "address": "100 Civic Center Plaza",
+      "city": "San Francisco",
+      "status": "Verified",
+      "createdAt": "2026-10-03T12:39:25.875Z"
+    }
+  ],
+  "donations": [
+    {
+      "id": "don-2041",
+      "trackingCode": "FS-2041",
+      "donorId": "usr-donor-1",
+      "donorName": "Elena Vance",
+      "donorOrganization": "GreenLeaf Bistro & Catering",
+      "donorType": "Restaurant",
+      "donorPhone": "+1 (415) 555-0142",
+      "title": "Herb-Roasted Grain Bowls & Warm Flatbreads",
+      "description": "Unserved catering trays prepared for a corporate luncheon. Packed cleanly in food-grade stainless and kraft containers with sealed lids.",
+      "category": "Cooked Meals",
+      "dietary": "Vegetarian",
+      "quantityServings": 55,
+      "weightKg": 24,
+      "storage": "Hot (Above 60°C)",
+      "preparedAt": "2026-12-02T11:09:25.875Z",
+      "expiresAt": "2026-12-02T17:09:25.875Z",
+      "pickupWindow": "Today, 2:00 PM – 5:30 PM",
+      "pickupAddress": "420 Market Street, Suite B",
+      "city": "San Francisco",
+      "imageUrl": "/src/assets/images/food_cooked_meals_1796214879695.jpg",
+      "status": "In Transit",
+      "handoffPin": "4829",
+      "claimedByNgoId": "usr-ngo-1",
+      "claimedByNgoName": "HopeKitchen Community Relief",
+      "claimedAt": "2026-12-02T11:51:25.875Z",
+      "volunteerName": "Mateo Alvarez",
+      "volunteerPhone": "+1 (415) 555-0211",
+      "vehicleInfo": "Refrigerated Van · Plate 7KFS902",
+      "estimatedArrival": "15 mins",
+      "dispatchedAt": "2026-12-02T12:21:25.875Z",
+      "createdAt": "2026-12-02T11:15:25.875Z",
+      "timeline": [
+        {
+          "step": 1,
+          "title": "Surplus Food Posted",
+          "description": "GreenLeaf Bistro listed 55 vegetarian servings with hot-hold safety check.",
+          "timestamp": "2026-12-02T11:15:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 2,
+          "title": "Claimed by Verified NGO",
+          "description": "HopeKitchen Community Relief reserved full batch for evening distribution.",
+          "timestamp": "2026-12-02T11:51:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 3,
+          "title": "Volunteer Dispatched",
+          "description": "Mateo Alvarez is en route in Refrigerated Van (Plate 7KFS902).",
+          "timestamp": "2026-12-02T12:21:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 4,
+          "title": "Picked Up & Delivered",
+          "description": "Awaiting handoff verification PIN 4829 at donor kitchen.",
+          "timestamp": null,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "don-2042",
+      "trackingCode": "FS-2042",
+      "donorId": "usr-donor-3",
+      "donorName": "Claire Moreau",
+      "donorOrganization": "Hearthstone Artisan Bakery",
+      "donorType": "Bakery",
+      "donorPhone": "+1 (415) 555-0166",
+      "title": "Artisan Sourdough Loaves & Multigrain Rolls",
+      "description": "Same-day baked sourdough boules, seeded rolls, and plain croissants boxed in breathable kraft crates.",
+      "category": "Bakery & Bread",
+      "dietary": "Vegetarian",
+      "quantityServings": 80,
+      "weightKg": 32,
+      "storage": "Ambient / Room Temp",
+      "preparedAt": "2026-12-02T08:39:25.875Z",
+      "expiresAt": "2026-12-03T06:39:25.875Z",
+      "pickupWindow": "Today, 4:00 PM – 8:00 PM",
+      "pickupAddress": "1524 Haight Street",
+      "city": "San Francisco",
+      "imageUrl": "/src/assets/images/food_bakery_bread_1796214880035.jpg",
+      "status": "Available",
+      "handoffPin": "7315",
+      "createdAt": "2026-12-02T11:39:25.875Z",
+      "timeline": [
+        {
+          "step": 1,
+          "title": "Surplus Food Posted",
+          "description": "Hearthstone Artisan Bakery listed 80 servings ready for ambient pickup.",
+          "timestamp": "2026-12-02T11:39:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 2,
+          "title": "Claimed by Verified NGO",
+          "description": "Open for NGO claim and pickup scheduling.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 3,
+          "title": "Volunteer Dispatched",
+          "description": "Pending NGO volunteer assignment.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 4,
+          "title": "Picked Up & Delivered",
+          "description": "Pending handoff and delivery confirmation.",
+          "timestamp": null,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "don-2043",
+      "trackingCode": "FS-2043",
+      "donorId": "usr-donor-2",
+      "donorName": "Marcus Chen",
+      "donorOrganization": "Oakridge Student Hostel",
+      "donorType": "Hostel",
+      "donorPhone": "+1 (415) 555-0189",
+      "title": "Fresh Organic Leafy Greens, Tomatoes & Apples",
+      "description": "Surplus weekly produce delivery from our campus dining pantry. Washed, sorted in clean wooden crates, never opened.",
+      "category": "Fresh Produce",
+      "dietary": "Vegan",
+      "quantityServings": 120,
+      "weightKg": 48,
+      "storage": "Refrigerated (2–5°C)",
+      "preparedAt": "2026-12-02T09:39:25.875Z",
+      "expiresAt": "2026-12-04T00:39:25.875Z",
+      "pickupWindow": "Today, 3:00 PM – 7:00 PM",
+      "pickupAddress": "880 Valencia Street",
+      "city": "San Francisco",
+      "imageUrl": "/src/assets/images/food_fresh_produce_1796214881258.jpg",
+      "status": "Available",
+      "handoffPin": "9104",
+      "createdAt": "2026-12-02T12:03:25.875Z",
+      "timeline": [
+        {
+          "step": 1,
+          "title": "Surplus Food Posted",
+          "description": "Oakridge Student Hostel listed 48 kg of fresh vegan produce crates.",
+          "timestamp": "2026-12-02T12:03:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 2,
+          "title": "Claimed by Verified NGO",
+          "description": "Open for NGO claim and pickup scheduling.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 3,
+          "title": "Volunteer Dispatched",
+          "description": "Pending NGO volunteer assignment.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 4,
+          "title": "Picked Up & Delivered",
+          "description": "Pending handoff and delivery confirmation.",
+          "timestamp": null,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "don-2044",
+      "trackingCode": "FS-2044",
+      "donorId": "usr-donor-1",
+      "donorName": "Elena Vance",
+      "donorOrganization": "GreenLeaf Bistro & Catering",
+      "donorType": "Restaurant",
+      "donorPhone": "+1 (415) 555-0142",
+      "title": "Spiced Lentil Stew & Steamed Jasmine Rice",
+      "description": "Freshly cooked dinner service surplus stored in insulated cambro carriers, ready for immediate evening shelter meal service.",
+      "category": "Cooked Meals",
+      "dietary": "Vegan",
+      "quantityServings": 40,
+      "weightKg": 18,
+      "storage": "Hot (Above 60°C)",
+      "preparedAt": "2026-12-02T10:39:25.875Z",
+      "expiresAt": "2026-12-02T15:39:25.875Z",
+      "pickupWindow": "Today, 3:30 PM – 5:00 PM",
+      "pickupAddress": "420 Market Street, Suite B",
+      "city": "San Francisco",
+      "imageUrl": "/src/assets/images/food_cooked_meals_1796214879695.jpg",
+      "status": "Claimed",
+      "handoffPin": "6250",
+      "claimedByNgoId": "usr-ngo-2",
+      "claimedByNgoName": "Harbor Family Shelter Network",
+      "claimedAt": "2026-12-02T12:15:25.875Z",
+      "volunteerName": "Hannah Brooks",
+      "volunteerPhone": "+1 (415) 555-0299",
+      "vehicleInfo": "Cargo Hybrid · Plate 5TRN118",
+      "estimatedArrival": "25 mins",
+      "createdAt": "2026-12-02T10:51:25.875Z",
+      "timeline": [
+        {
+          "step": 1,
+          "title": "Surplus Food Posted",
+          "description": "GreenLeaf Bistro listed 40 servings of hot vegan lentil stew.",
+          "timestamp": "2026-12-02T10:51:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 2,
+          "title": "Claimed by Verified NGO",
+          "description": "Harbor Family Shelter Network claimed this donation for evening family service.",
+          "timestamp": "2026-12-02T12:15:25.875Z",
+          "completed": true
+        },
+        {
+          "step": 3,
+          "title": "Volunteer Dispatched",
+          "description": "Hannah Brooks assigned — preparing for departure.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 4,
+          "title": "Picked Up & Delivered",
+          "description": "Pending handoff verification.",
+          "timestamp": null,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "don-2039",
+      "trackingCode": "FS-2039",
+      "donorId": "usr-donor-2",
+      "donorName": "Marcus Chen",
+      "donorOrganization": "Oakridge Student Hostel",
+      "donorType": "Hostel",
+      "donorPhone": "+1 (415) 555-0189",
+      "title": "Sealed Dry Pantry Staples & Breakfast Oats",
+      "description": "Unopened bulk cases of rolled oats, whole wheat pasta, and canned chickpeas from end-of-term hostel kitchen inventory.",
+      "category": "Packaged & Dry Goods",
+      "dietary": "Vegan",
+      "quantityServings": 160,
+      "weightKg": 60,
+      "storage": "Ambient / Room Temp",
+      "preparedAt": "2026-12-01T08:39:25.876Z",
+      "expiresAt": "2027-01-01T12:39:25.876Z",
+      "pickupWindow": "Yesterday, 1:00 PM – 4:00 PM",
+      "pickupAddress": "880 Valencia Street",
+      "city": "San Francisco",
+      "imageUrl": "/src/assets/images/about_community_delivery_1796214879106.jpg",
+      "status": "Delivered",
+      "handoffPin": "3391",
+      "claimedByNgoId": "usr-ngo-1",
+      "claimedByNgoName": "HopeKitchen Community Relief",
+      "claimedAt": "2026-12-01T10:39:25.876Z",
+      "volunteerName": "Mateo Alvarez",
+      "volunteerPhone": "+1 (415) 555-0211",
+      "vehicleInfo": "Refrigerated Van · Plate 7KFS902",
+      "dispatchedAt": "2026-12-01T11:39:25.876Z",
+      "deliveredAt": "2026-12-01T12:39:25.876Z",
+      "createdAt": "2026-12-01T09:39:25.876Z",
+      "timeline": [
+        {
+          "step": 1,
+          "title": "Surplus Food Posted",
+          "description": "Oakridge Student Hostel posted 60 kg of sealed dry staples.",
+          "timestamp": "2026-12-01T09:39:25.876Z",
+          "completed": true
+        },
+        {
+          "step": 2,
+          "title": "Claimed by Verified NGO",
+          "description": "HopeKitchen Community Relief claimed full dry-goods batch.",
+          "timestamp": "2026-12-01T10:39:25.876Z",
+          "completed": true
+        },
+        {
+          "step": 3,
+          "title": "Volunteer Dispatched",
+          "description": "Mateo Alvarez departed from HopeKitchen hub.",
+          "timestamp": "2026-12-01T11:39:25.876Z",
+          "completed": true
+        },
+        {
+          "step": 4,
+          "title": "Picked Up & Delivered",
+          "description": "Verified PIN 3391 · Delivered safely to HopeKitchen pantry.",
+          "timestamp": "2026-12-01T12:39:25.876Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "don-2045",
+      "trackingCode": "FS-2045",
+      "donorId": "usr-donor-1",
+      "donorName": "Elena Vance",
+      "donorOrganization": "GreenLeaf Bistro & Catering",
+      "donorType": "Restaurant",
+      "donorPhone": "+1 (415) 555-0142",
+      "title": "Hotel Banquet Mediterranean Salad & Hummus Trays",
+      "description": "Chilled catering platters with sealed dressings, pita triangles, and roasted vegetables. Kept continuously at 4°C.",
+      "category": "Cooked Meals",
+      "dietary": "Halal",
+      "quantityServings": 65,
+      "weightKg": 26,
+      "storage": "Refrigerated (2–5°C)",
+      "preparedAt": "2026-12-02T11:39:25.876Z",
+      "expiresAt": "2026-12-02T20:39:25.876Z",
+      "pickupWindow": "Today, 4:30 PM – 8:30 PM",
+      "pickupAddress": "420 Market Street, Suite B",
+      "city": "San Francisco",
+      "imageUrl": "/src/assets/images/hero_foodshare_kitchen_1796214878500.jpg",
+      "status": "Available",
+      "handoffPin": "5180",
+      "createdAt": "2026-12-02T12:15:25.876Z",
+      "timeline": [
+        {
+          "step": 1,
+          "title": "Surplus Food Posted",
+          "description": "GreenLeaf Bistro listed 65 chilled Halal catering servings.",
+          "timestamp": "2026-12-02T12:15:25.876Z",
+          "completed": true
+        },
+        {
+          "step": 2,
+          "title": "Claimed by Verified NGO",
+          "description": "Open for NGO claim and pickup scheduling.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 3,
+          "title": "Volunteer Dispatched",
+          "description": "Pending NGO volunteer assignment.",
+          "timestamp": null,
+          "completed": false
+        },
+        {
+          "step": 4,
+          "title": "Picked Up & Delivered",
+          "description": "Pending handoff and delivery confirmation.",
+          "timestamp": null,
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

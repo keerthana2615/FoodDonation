@@ -1,0 +1,6 @@
+{
+  "name": "FoodShare – Smart Food Donation & Redistribution Platform",
+  "description": "Connects food donors such as restaurants, hostels, hotels, and individuals with verified NGOs to rescue surplus food and coordinate timely pickups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
